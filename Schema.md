@@ -23,13 +23,13 @@
 | title | string | not null, indexed |
 | description | string | not null |
 | video_link | string | not null, unique |
-| channel_id | string | not null, indexed, unique, foreign key |
+| user_id | integer | not null, unique, indexed, foreign key |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 
 * index on title
-* index on channel_id, unique: true
-* channel_id references channels
+* index on user_id, unique: true
+* user_id references users
 
 ### channels
 
