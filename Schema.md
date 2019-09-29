@@ -31,7 +31,7 @@
 * index on user_id, unique: true
 * user_id references users
 
-{% ### channels %}
+### channels
 
 | column name	| data type     | details  |
 | ------------- |:-------------:| --------:|
@@ -44,9 +44,9 @@
 * index on user_id, unique: true
 * index on video_id, unique: true
 * user_id references users
-* video_id references videos %}
+* video_id references videos
 
-### comments
+<!--- ### comments
 
 | column name	| data type     | details  |
 | ------------- |:-------------:| --------:|
@@ -60,8 +60,8 @@
 * index on user_id 
 * index on video_id, unique: true
 * user_id references users
-* video_id references videos
-
+* video_id references videos 
+--->
 ### likes
 
 | column name	| data type     | details  |
