@@ -31,7 +31,7 @@
 * index on user_id, unique: true
 * user_id references users
 
-{% ### channels
+{% ### channels %}
 
 | column name	| data type     | details  |
 | ------------- |:-------------:| --------:|
