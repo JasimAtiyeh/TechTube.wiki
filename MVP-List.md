@@ -20,6 +20,6 @@
 
 ### 6. Search (2 days)
 * Users can search for videos
-* Users can search for a channel
+<!--- * Users can search for a channel --->
 
 ### 7. Production README (1 day)
