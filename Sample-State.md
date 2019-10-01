@@ -41,7 +41,7 @@
       },
       3: {
         id: 3,
-        title: æWorst Music Video Ever",
+        title: "Worst Music Video Ever",
         description: "so bad it's.......good ? ",
         video_link : "https://www.youtube.com/watch?v=6EqxOvMIYMU",
         user_id: 1,
@@ -50,13 +50,13 @@
     comments: {
       1: {
         id: 1,
-        body: "Worst video I have ever seen!",
+        body: "Worst video I've ever seen!",
         user_id: 2,
         video_id: 1,
       },
       2: {
         id: 2,
-        body: "Aweful! This person should be banned!",
+        body: "Awful! This person should be banned!",
         user_id: 3,
         video_id: 2,
       },
