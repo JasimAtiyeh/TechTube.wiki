@@ -42,7 +42,7 @@
       3: {
         id: 3,
         title: 'Worst Music Video Ever',
-        description: 'so bad it's.......good ? ',
+        description: 'so bad it/'s.......good ? ',
         video_link : 'https://www.youtube.com/watch?v=6EqxOvMIYMU',
         user_id: 1,
       }
