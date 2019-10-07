@@ -23,6 +23,6 @@ The following routes, defined in App, will render components between NavBar and 
   * ProfilePage
 * /videos/new
   * VideoUpload
-* videos/:video_id
+* /videos/:video_id
   * VideoShow
   * LikeVideo
