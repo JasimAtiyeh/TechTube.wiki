@@ -7,18 +7,11 @@ Our components are organized as follows:
 
 The following routes, defined in App, will render components between NavBar and Footer.
 * /
-  * index
+  * VideoIndex
 * /login
   * SessionForm
 * /signup
   * UserForm
-* /videos
-  * VideoIndex
-* /videos/comments
-  * NewCommentFrom
-  * CommentIndexItem
-* /videos/comments/:comment_id/edit
-  * EditCommentForm
 * /users/:user_id
   * ProfilePage
 * /videos/new
@@ -26,3 +19,6 @@ The following routes, defined in App, will render components between NavBar and 
 * /videos/:video_id
   * VideoShow
   * LikeVideo
+  * NewCommentFrom
+  * EditCommentForm
+  * CommentIndexItem
