@@ -36,6 +36,7 @@
         title: "The Most Unsatisfying Video in the World ever made",
         description: "The Most Unsatisfying Video in the World ever made",
         channel_name: "casper",
+        video_url: https://www.youtube.com/watch?v=adcAbAJtElc,
         thunmbnail_link: video.thumbnail,
         comments: [3, 34, 12]
       },
@@ -44,6 +45,7 @@
         title: "Top 10 Stars Who Were Booed at Award Shows",
         description: "Top 10 Stars Who Were Booed at Award Shows",
         channel_name: "poltergeist",
+        video_url: https://www.youtube.com/watch?v=adcAbAJtElc,
         thunmbnail_link: video.thumbnail,
         comments: [3, 34, 12]
       },
@@ -52,6 +54,7 @@
         title: "Worst Music Video Ever",
         description: "so bad it's.......good ? ",
         channel_name: "ghost hunters",
+        video_url: https://www.youtube.com/watch?v=adcAbAJtElc,
         thunmbnail_link: video.thumbnail,
         comments: [3, 34, 12]
       }
