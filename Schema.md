@@ -69,8 +69,8 @@
 | user_id | integer | not null, indexed, unique, foreign key |
 | likable_id | integer | not null, indexed, foreign key |
 | likable_type | string | not null |
-| like | boolean | |
-| dislike | boolean | |
+| like | boolean | polymorphic |
+| dislike | boolean | polymorphic |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 
