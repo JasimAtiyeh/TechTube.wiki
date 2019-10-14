@@ -26,5 +26,5 @@
 * DELETE /api/comments/:id - delete comments
 
 ### likes
-* POST /api/:comment_id/likes - like a video
-* DELETE /api/:comment_id/likes - unlike a video
+* POST /api/:video_id/likes - like a video
+* DELETE /api/:video_id/likes - unlike a video
